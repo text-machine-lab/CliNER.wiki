@@ -70,7 +70,7 @@ In order to tell CliNER that the tables are there, you must edit the file "$CLIN
 
 ***
 
-_Please email wboag@cs.uml.edu with your installation issues/questions._
+_Please email wboag@mit.edu with your installation issues/questions._
 
 ### i2b2 2010 Shared Task Data
 
